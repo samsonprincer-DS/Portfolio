@@ -1,0 +1,240 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Samson Prince | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<script>
+  function toggleSkill(id) {
+    const content = document.getElementById(id);
+    const icon = document.getElementById("icon-" + id);
+
+    if (content.classList.contains("hidden")) {
+      content.classList.remove("hidden");
+      icon.textContent = "−";
+    } else {
+      content.classList.add("hidden");
+      icon.textContent = "+";
+    }
+  }
+</script>
+<body class="bg-neutral-900 text-white font-sans">
+
+<!-- HERO -->
+<section class="grid md:grid-cols-2 min-h-screen">
+  <div class="flex flex-col justify-center px-12 bg-neutral-100 text-black">
+    <p class="text-lg">Hi, I am</p>
+    <h1 class="text-5xl font-bold mt-2">Samson Prince</h1>
+    <p class="mt-4 text-gray-700">
+      AI / ML Engineer • Data Analyst • Web Developer
+    </p>
+
+    <div class="flex gap-4 mt-6">
+      <a href="https://github.com/samsonprincer-DS">GitHub</a>
+      <a href="https://www.linkedin.com/in/samsonprincer">LinkedIn</a>
+      <a href="mailto:samsonprince.r@gmail.com">Email</a>
+    </div>
+  </div>
+
+  <div class="flex items-center justify-center bg-black">
+    <img src="{% static 'images/profile.png' %}"
+     class="h-[80%] object-cover"
+     alt="Samson Prince">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="px-12 py-20">
+  <h2 class="text-3xl font-bold mb-6">About Me</h2>
+  <p class="max-w-3xl text-gray-300">
+    I am a motivated AI/ML fresher who actively strengthens my skills by building real-world, project-based solutions. Through hands-on projects, I have gained practical experience in data collection, cleaning, exploratory data analysis (EDA), feature engineering, and model development. I work with tools like Python, SQL, Power BI, and Tableau to transform raw data into meaningful insights and interactive dashboards. Each project helps me improve my problem-solving approach, understand end-to-end machine learning workflows, and apply theoretical concepts to real datasets, preparing me for entry-level roles in data science and machine learning.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section class="px-12 py-20 bg-neutral-800">
+  <h2 class="text-3xl font-bold mb-12 text-white">Skills</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+    <!-- Skill Card -->
+    <div class="bg-neutral-900 rounded-2xl p-6 transition-all duration-300 hover:bg-neutral-700">
+      <button onclick="toggleSkill('python')"
+        class="w-full flex justify-between items-center text-lg font-semibold">
+        Python
+        <span id="icon-python">+</span>
+      </button>
+      <div id="python" class="hidden mt-4 text-gray-300 text-sm leading-relaxed">
+        Experience in data analysis, EDA, feature engineering, and machine learning model
+        development using NumPy, Pandas, Scikit-learn, and Matplotlib.
+      </div>
+    </div>
+
+    <div class="bg-neutral-900 rounded-2xl p-6 transition-all duration-300 hover:bg-neutral-700">
+      <button onclick="toggleSkill('sql')"
+        class="w-full flex justify-between items-center text-lg font-semibold">
+        SQL
+        <span id="icon-sql">+</span>
+      </button>
+      <div id="sql" class="hidden mt-4 text-gray-300 text-sm leading-relaxed">
+        Hands-on experience writing complex queries, joins, subqueries,
+        and analyzing structured datasets for business insights.
+      </div>
+    </div>
+
+    <div class="bg-neutral-900 rounded-2xl p-6 transition-all duration-300 hover:bg-neutral-700">
+      <button onclick="toggleSkill('ml')"
+        class="w-full flex justify-between items-center text-lg font-semibold">
+        Machine Learning
+        <span id="icon-ml">+</span>
+      </button>
+      <div id="ml" class="hidden mt-4 text-gray-300 text-sm leading-relaxed">
+        Worked with supervised and unsupervised learning algorithms,
+        model evaluation, and deployment using Django.
+      </div>
+    </div>
+
+    <div class="bg-neutral-900 rounded-2xl p-6 transition-all duration-300 hover:bg-neutral-700">
+      <button onclick="toggleSkill('bi')"
+        class="w-full flex justify-between items-center text-lg font-semibold">
+        Power BI & Tableau
+        <span id="icon-bi">+</span>
+      </button>
+      <div id="bi" class="hidden mt-4 text-gray-300 text-sm leading-relaxed">
+        Created interactive dashboards, KPIs, trend analysis, and business
+        reports to support data-driven decisions.
+      </div>
+    </div>
+
+    <div class="bg-neutral-900 rounded-2xl p-6 transition-all duration-300 hover:bg-neutral-700">
+      <button onclick="toggleSkill('excel')"
+        class="w-full flex justify-between items-center text-lg font-semibold">
+        Microsoft Excel
+        <span id="icon-excel">+</span>
+      </button>
+      <div id="excel" class="hidden mt-4 text-gray-300 text-sm leading-relaxed">
+        Advanced Excel skills including Pivot Tables, Power Query,
+        dashboards, KPI tracking, and business reporting.
+      </div>
+    </div>
+
+    <div class="bg-neutral-900 rounded-2xl p-6 transition-all duration-300 hover:bg-neutral-700">
+      <button onclick="toggleSkill('web')"
+        class="w-full flex justify-between items-center text-lg font-semibold">
+        Web Development
+        <span id="icon-web">+</span>
+      </button>
+      <div id="web" class="hidden mt-4 text-gray-300 text-sm leading-relaxed">
+        Built responsive web applications using Django, React,
+        Tailwind CSS, and REST APIs.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<!-- PROJECTS -->
+<!-- PROJECTS -->
+<section class="px-12 py-20 bg-neutral-900">
+  <h2 class="text-3xl font-bold mb-12 text-white">Projects</h2>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+    <!-- Project Card -->
+    <div class="bg-neutral-800 rounded-2xl overflow-hidden shadow-lg hover:scale-[1.02] transition">
+      <img 
+        src="https://imgs.search.brave.com/l51kpfBi68KFGk2V1ySre5dUIQNJRPymAlTfwdPl0CI/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/ZHJpYmJibGUuY29t/L3VzZXJ1cGxvYWQv/MTMwMTg5NjYvZmls/ZS9vcmlnaW5hbC0z/M2JmNjQ4NjUxZDQ4/NzEwYjY2YjU1NzMw/NzRjNmVhZi5wbmc_/Zm9ybWF0PXdlYnAm/cmVzaXplPTQwMHgz/MDAmdmVydGljYWw9/Y2VudGVy"
+        alt="Sales Dashboard Project"
+        class="w-full h-48 object-cover"
+      />
+      <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2 text-white">
+          Pizza Sales Analytics
+        </h3>
+        <p class="text-gray-400 text-sm mb-4">
+          Developed an interactive Pizza Sales Dashboard to analyze sales performance and customer trends using SQL, Python, Excel, and Power BI. Extracted and queried raw sales data using SQL, performed data cleaning, transformation, and exploratory data analysis (EDA) with Python and Excel, and designed dynamic dashboards in Power BI. The dashboard highlights key metrics such as total revenue, average order value, top-selling pizzas, category-wise sales, and time-based trends, enabling data-driven business insights and decision-making.
+        </p>
+        <p class="text-xs text-gray-500">
+          Power BI • Excel • Python • Data Visualization • SQL • Pandas • Data Cleaning • EDA • Dashboarding
+        </p>
+      </div>
+    </div>
+
+    <!-- Project Card -->
+    <div class="bg-neutral-800 rounded-2xl overflow-hidden shadow-lg hover:scale-[1.02] transition">
+        <!--<img src="https://example.com/image.jpg" alt="Description of image" width="300" height="200">-->
+      <img 
+        src="https://imgs.search.brave.com/Hq_heZP0uSA0AR3cM1I9-EU4i4NtSaChFH-KXihSP7Y/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90aGVi/b25lc2NpZW5jZS5j/b20vY2RuL3Nob3Av/YXJ0aWNsZXMvTW90/aGVyX21lYXN1cmlu/Z19oZWlnaHRfb2Zf/aGVyX2RhdWd0aGVy/X25lYXJfd2hpdGVf/d2FsbF9kZTdmYzU1/OC04YjJhLTQ3NzQt/YWRhOC0xZTBmNzA0/YTNkMThfMTAwMHgx/MDAwLmpwZz92PTE2/MDA3NTM0NTE"
+        alt="Machine Learning Project"
+        class="w-full h-48 object-cover"
+      />
+      <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2 text-white">
+          ML Height Prediction System
+        </h3>
+        <p class="text-gray-400 text-sm mb-4">
+          Developed a machine learning model using Linear Regression to predict a person’s height based on weight. Performed data preprocessing, exploratory data analysis (EDA), feature selection, and model evaluation to improve prediction accuracy. The trained model was integrated and deployed using Django, allowing users to input weight values through a web interface and receive real-time height predictions. This project demonstrates end-to-end experience in machine learning model development, backend integration, and web deployment.
+        </p>
+        <p class="text-xs text-gray-500">
+          Python • Linear regression • Django • pandas • NumPy • Scikit-learn • HTML • CSS
+        </p>
+      </div>
+    </div>
+
+    <!-- Project Card -->
+    <div class="bg-neutral-800 rounded-2xl overflow-hidden shadow-lg hover:scale-[1.02] transition">
+      <img 
+        src="{% static 'images/salary_prediction.png' %}"
+        alt="Machine learning project"
+        class="w-full h-48 object-cover"
+      />
+      <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2 text-white">
+          Employee Salary prediction
+        </h3>
+        <p class="text-gray-400 text-sm mb-4">
+          Developed an Employee Salary Prediction System using the K-Nearest Neighbors (KNN) algorithm to estimate salaries based on key employee attributes. The project involved data cleaning, exploratory data analysis (EDA), feature scaling, and model evaluation to improve prediction accuracy. The trained model was deployed using Django, enabling users to input employee details and receive real-time salary predictions through a web interface.
+        </p>
+        <p class="text-xs text-gray-500">
+          Python • Pandas • NumPy •Scikit-learn • KNN • Django • HTML • CSS
+        </p>
+      </div>
+    </div>
+
+    <!-- Project Card -->
+    <div class="bg-neutral-800 rounded-2xl overflow-hidden shadow-lg hover:scale-[1.02] transition">
+      <img 
+        src="https://imgs.search.brave.com/g1eOcjYYCLJJa4A-kQCIh-PZEDgdUKqgNS35PI3WEp4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5saWNkbi5jb20v/ZG1zL2ltYWdlL0M0/RDEyQVFIemZCRURj/QlBrYmcvYXJ0aWNs/ZS1jb3Zlcl9pbWFn/ZS1zaHJpbmtfNzIw/XzEyODAvMC8xNjI5/MTQyODc5MDExP2U9/MjE0NzQ4MzY0NyZ2/PWJldGEmdD05My03/RGkxdXpEaHdjbjh4/VC1BSXhPQ09FV2pD/QVFpWU9sTmlneVZk/TVpj"
+        class="w-full h-48 object-cover"
+      />
+      <div class="p-6">
+        <h3 class="text-xl font-semibold mb-2 text-white">
+          Customer Purchase Prediction
+        </h3>
+        <p class="text-gray-400 text-sm mb-4">
+          Built a machine learning classification model using Logistic Regression to predict whether a customer will purchase a product based on their salary. Performed data preprocessing, exploratory data analysis (EDA), feature scaling, and model evaluation to improve prediction performance. The trained model was deployed using Django, providing a web-based interface where users can input customer salary and receive real-time purchase predictions. This project demonstrates practical experience in classification algorithms, predictive analytics, and end-to-end ML deployment.
+        <p class="text-xs text-gray-500">
+          Python • Pandas • NumPy •Scikit-learn • Logistic Regression • Django • HTML • CSS
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- CONTACT -->
+<section class="px-12 py-20 bg-black text-center">
+  <h2 class="text-3xl font-bold mb-4">Let’s Work Together</h2>
+  <a href="mailto:samsonprince.r@gmail.com"
+     class="inline-block mt-4 bg-white text-black px-6 py-3 rounded-lg">
+     Contact Me
+  </a>
+</section>
+
+</body>
+</html>
